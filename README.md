@@ -1,3 +1,5 @@
+
+
 # mcp-sns-server MCP Server
 
 A Model Context Protocol server for interacting with DAOs on the Internet Computer
@@ -8,7 +10,7 @@ This is a TypeScript-based MCP server that implements an interface to Service Ne
 
 ## Setup
 
-add your seed phrase to env file
+add your seed phrase to env file as `SEED_PHRASE`
 
 ```
 cp .env.example .env
